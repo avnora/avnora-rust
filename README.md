@@ -1,54 +1,39 @@
-<p align="center" style="margin: 64px 0 80px;">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg">
-    <img alt="Avnora" src=".github/assets/logo-light.svg" height="56">
-  </picture>
-</p>
+[![Avnora Logo](https://raw.githubusercontent.com/avnora/.github/main/profile/assets/logo.svg)](https://github.com/avnora/avnora-rust)
 
 ## About AvnoraRust
 
-> **Note:** This repository contains the core code of the AvnoraRust framework. If you want to build an application using AvnoraRust, start with the [Quick Start](#quick-start).
+> **Note:** This repository contains the core code of the AvnoraRust framework. If you want to build an application using AvnoraRust, visit the main [AvnoraRust repository](https://github.com/avnora/avnora-rust).
 
-**AvnoraRust is a full-stack Rust framework for building ambitious web applications.**
+AvnoraRust is a full-stack Rust framework built for ambitious applications. We believe building software should be a productive, rewarding experience from day one. AvnoraRust gives you everything you need out of the box by handling the foundational pieces of modern web development, such as:
 
-Zero-dependency pure `std` Rust framework following the **AvnoraPHP** architecture pattern: core capabilities live in `src/core/`, models in `src/models.rs`, and migrations in `migrations/`.
+- [Simple, fast routing engine](https://github.com/avnora/avnora-rust/blob/main/DOCS.md#routing)
+- Expressive [request validation](https://github.com/avnora/avnora-rust/blob/main/DOCS.md#validation)
+- Multiple back-ends for [session](https://github.com/avnora/avnora-rust/blob/main/DOCS.md#sessions) and [cache](https://github.com/avnora/avnora-rust/blob/main/DOCS.md#cache) storage
+- Expressive, intuitive [database ORM](https://github.com/avnora/avnora-rust/blob/main/DOCS.md#models)
+- Database agnostic [schema migrations](https://github.com/avnora/avnora-rust/blob/main/DOCS.md#migrations)
+- [Robust background job processing](https://github.com/avnora/avnora-rust/blob/main/DOCS.md#queues)
+- [Concurrent task management](https://github.com/avnora/avnora-rust/blob/main/DOCS.md#tasks)
+- [Real-time event broadcasting](https://github.com/avnora/avnora-rust/blob/main/DOCS.md#broadcasting)
+- Modern full-stack frontend integration
 
----
+AvnoraRust is accessible, yet powerful, providing tools needed for large, robust applications. A superb combination of simplicity, elegance, and innovation gives you a complete toolset required to build any application with which you are tasked.
 
-## Quick Start
+## Learning AvnoraRust
 
-```sh
-cargo test
-cargo run -- about
-cargo run -- features:list
-```
+AvnoraRust has extensive and thorough [documentation](https://github.com/avnora/avnora-rust/blob/main/DOCS.md), making it a breeze to get started with the framework. If you're new to AvnoraRust, start with the [Quick Start](https://github.com/avnora/avnora-rust/blob/main/DOCS.md#quick-start).
 
-## Core Capabilities
+## Contributing
 
-- **Router & Middleware:** Named and dynamic routes, groups, global middleware, route middleware, and typed request/response contexts.
-- **Models:** Standard `User`, `EmailLog`, and `SystemSetting` structs.
-- **Migrations:** SQL migrations with `Migrator`, including the standard users, email logs, and settings tables.
-- **Auth & Security:** Auth, CORS, CSRF, idempotency, rate-limit, and role middleware.
-- **Application Tooling:** Cache, events, platform services, feature catalog, and CLI commands.
+We welcome bug reports and feature ideas as [issues](https://github.com/avnora/avnora-rust/issues). This repository doesn't accept pull requests from outside contributors. Instead, once the Avnora team approves an issue, an agent makes the change and opens the pull request.
 
-## Project Structure
+## Code of Conduct
 
-```text
-app/
-  models/            Model re-exports
-  middlewares/       Middleware re-exports
-core/                Framework kernel and services
-migrations/          Versioned SQL migrations
-src/
-  core/              Router, middleware, cache, migrator, platform
-  models.rs          User, EmailLog, SystemSetting
-  main.rs            CLI entrypoint
-```
+In order to ensure that the Avnora community is welcoming to all, please review and abide by the [Code of Conduct](https://github.com/avnora/.github/blob/main/CODE_OF_CONDUCT.md).
 
-## Models & Migrations
+## Security Vulnerabilities
 
-The initial migration creates the standard `users`, `email_logs`, and `system_settings` tables.
+Please review [our security policy](https://github.com/avnora/avnora-rust/security/policy) on how to report security vulnerabilities.
 
 ## License
 
-MIT ? see [LICENSE](LICENSE).
+AvnoraRust is open-sourced software licensed under the [MIT license](https://github.com/avnora/avnora-rust/blob/main/LICENSE).
