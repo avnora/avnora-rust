@@ -1,0 +1,10 @@
+[package]
+name = "avnorarust"
+version = "1.0.0"
+edition = "2021"
+description = "AvnoraRust Framework — Zero-bloat Rust web framework following the AVNORA pattern."
+license = "MIT"
+
+[[bin]]
+name = "avnora"
+path = "src/main.rs"
